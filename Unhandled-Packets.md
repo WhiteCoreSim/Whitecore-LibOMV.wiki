@@ -4,6 +4,7 @@ These are the current Unhandled Packets in (Win)GridProxy. If you find any new o
 * DisplayNameUpdate
 * FetchInventory
 * GroupAPIv1
+* GroupMemberData
 * GroupProposalBallot
 * ParcelMediaURLFilterList
 * ResourceCostSelected
